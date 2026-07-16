@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+cricket_gpt.egg-info/PKG-INFO
+cricket_gpt.egg-info/SOURCES.txt
+cricket_gpt.egg-info/dependency_links.txt
+cricket_gpt.egg-info/requires.txt
+cricket_gpt.egg-info/top_level.txt

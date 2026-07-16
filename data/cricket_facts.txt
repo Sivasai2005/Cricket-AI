@@ -1,0 +1,15 @@
+Cricket is played between two teams of 11 players.
+A cricket match can be played in Test, ODI, or T20 format.
+A Test match can last up to five days.
+One day international matches have 50 overs per side.
+T20 matches have 20 overs per side and are the shortest format.
+A cricket ball is bowled by the bowler and hit by the batter.
+A wicket is the target for the bowler to break.
+A boundary scores four runs if the ball reaches the rope after touching the ground.
+A boundary scores six runs if the ball goes over the rope in the air.
+The captain leads the team and makes decisions on the field.
+The pitch is the central strip where the bowler delivers the ball.
+The fielders try to stop runs and take wickets.
+A batter can be out by bowled, caught, run out, stumped, lbw, or hit wicket.
+The team with the most runs wins the match.
+Cricket is very popular in India, Australia, England, Pakistan, and South Africa.
